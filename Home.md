@@ -6,7 +6,6 @@ Welcome to the Racing-car-game wiki!
 ### Gameplay & Fun Stuff
 - AI opponent cars (easy → hardcore difficulty)
 - Ghost car – race against your best lap
-- Power-ups on track (turbo boost, oil spill, missile, etc.)
 - Weather effects (rain = slippery, night mode, fog)
 - Day/night cycle
 
