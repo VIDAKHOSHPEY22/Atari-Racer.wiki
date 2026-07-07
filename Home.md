@@ -1,6 +1,6 @@
 Welcome to the Wiki!
 
-# Future Ideas & Feature Wishlist
+# Future Ideas
 
 Everything listed here is a proposal — nothing is promised or scheduled. Browse the list, find something that excites you, and turn it into a pull request.
 
@@ -10,14 +10,14 @@ Everything listed here is a proposal — nothing is promised or scheduled. Brows
 
 - AI opponent cars with scalable difficulty (easy through hardcore)
 - Ghost car mode — race against a replay of your personal best
-- Weather system: rain reduces traction, fog limits visibility
+- Weather system: rain reduces traction
 - Day/night cycle with dynamic lighting
 
 ---
 
 ## Tracks & Levels
 
-- 10 or more hand-crafted tracks across distinct environments: city, desert, mountain, snow, and more
+- 10 or more hand-crafted tracks across distinct environments: city, desert, mountain, snow..
 
 ---
 
