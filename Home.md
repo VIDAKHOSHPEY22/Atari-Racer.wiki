@@ -10,8 +10,6 @@ Everything listed here is a proposal — nothing is promised or scheduled. Brows
 
 - AI opponent cars with scalable difficulty (easy through hardcore)
 - Ghost car mode — race against a replay of your personal best
-- Weather system: rain reduces traction
-- Day/night cycle with dynamic lighting
 
 ---
 
@@ -27,7 +25,7 @@ Everything listed here is a proposal — nothing is promised or scheduled. Brows
 - Cosmetic customization: paint jobs, decals, neon lighting, spoilers
 - Upgrade system covering engine, tires, and nitro
 - Additional particle effects: smoke, sparks, dust, burnouts
-- Screen shake on impacts, slow-motion crash sequences, expanded sound design
+- Screen shake on impacts, slow-motion crash sequences
 
 ---
 
@@ -35,7 +33,6 @@ Everything listed here is a proposal — nothing is promised or scheduled. Brows
 
 - Local save system for best times and ghost replay data
 - Controller and joystick support
-- Achievements system
 - HUD improvements: speedometer, minimap, lap counter
 - Photo mode: pause mid-race and capture a screenshot
 
