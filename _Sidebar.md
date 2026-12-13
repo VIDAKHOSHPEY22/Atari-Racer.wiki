@@ -1,6 +1,5 @@
 - **🏎️ Atari-Racer**
   - [[Home|🏠 Home]]
-  - [[Future Ideas|✨ Future Ideas]]
 
 - **🎮 Gameplay (OLD)**
   - [📹 Watch Gameplay](https://youtu.be/k5jrHx1iIzo)
