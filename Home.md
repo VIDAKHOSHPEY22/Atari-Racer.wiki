@@ -1,41 +1,5 @@
 Welcome to the Wiki!
 
-# Future Ideas
-
-Everything listed here is a proposal — nothing is promised or scheduled. Browse the list, find something that excites you, and turn it into a pull request.
-
----
-
-## Gameplay
-
-- AI opponent cars with scalable difficulty (easy through hardcore)
-- Ghost car mode — race against a replay of your personal best
-
----
-
-## Tracks & Levels
-
-- 10 or more hand-crafted tracks across distinct environments: city, desert, mountain, snow..
-
----
-
-## Customization & Visual Polish
-
-- Expanded car roster with unique handling characteristics per model
-- Cosmetic customization: paint jobs, decals, neon lighting, spoilers
-- Upgrade system covering engine, tires, and nitro
-- Additional particle effects: smoke, sparks, dust, burnouts
-- Screen shake on impacts, slow-motion crash sequences
-
----
-
-## Technical Additions
-
-- Local save system for best times and ghost replay data
-- Controller and joystick support
-- HUD improvements: speedometer, minimap, lap counter
-- Photo mode: pause mid-race and capture a screenshot
-
 ---
 
 ## Contributing
@@ -46,4 +10,4 @@ See [CONTRIBUTING.md](../CONTRIBUTING.md) for the full contribution guide.
 
 ---
 
-*High Speed Racer — built by the community, for the community.*
+*Atari-Racer — The Best of the Best.*
