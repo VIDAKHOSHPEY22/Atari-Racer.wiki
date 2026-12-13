@@ -1,7 +1,6 @@
 - **🏎️ Atari-Racer**
   - [[Home|🏠 Home]]
   - [[Future Ideas|✨ Future Ideas & Wishlist]]
-  - [[How to Add Car Skins|🎨 Add Your Own Car]]
   - [[Contributors|👥 Awesome Contributors]]
 
 - **🎮 Gameplay**
