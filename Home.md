@@ -1,4 +1,6 @@
-Welcome to the Wiki!
+Welcome to the Old Wiki!
+
+See readme and checklist for latest updates
 
 ---
 
